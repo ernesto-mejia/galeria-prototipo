@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>KC2026 · Gallery Live</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="stage"><canvas id="view" aria-label="Showroom 3D interactivo"></canvas><div id="labels"></div>
+<header style="display: none;"><div class="brand" style="display: none;">KC / 2026 </div><div class="actions"><button id="intro">↻ Intro</button><button id="quality">Alta calidad</button><button id="fullscreen" aria-label="Pantalla completa">⛶</button></div></header>
+<div id="loading" role="status" style="display: none;"><div class="eyebrow">Preparando la colección</div><h2>Entrando al showroom</h2><div class="track"><div id="progress"></div></div><p id="loadtext">Inicializando motor 3D…</p></div>
+<section id="hero"><div class="eyebrow">The gallery / 01</div><h1>Una nueva<br>perspectiva.</h1><p>La colección, a tu ritmo.</p><button id="skip" class="primary">Explorar ahora →</button></section>
+<aside id="catalog"><div class="eyebrow"></div><div id="cars"></div></aside>
+<aside id="details"><div class="eyebrow">SHOWROOM VIRTUAL</div><h2 id="name">Explora la colección</h2><p id="description">Selecciona un modelo para acercarte y girar a su alrededor.</p><div id="carActions" hidden><div class="actions"><button id="orbit" style="display: none;">Girar 360°</button><button id="front">Vista frontal</button></div><a id="config" class="primary" href="../ev3/index.html">Configurar vehículo →</a></div></aside>
+<div id="navigation" style="display: none;"><div class="pad"><span></span><button data-key="w" aria-label="Avanzar">↑</button><span></span><button data-key="a" aria-label="Izquierda">←</button><button data-key="s" aria-label="Retroceder">↓</button><button data-key="d" aria-label="Derecha">→</button></div><small>WASD / flechas · Arrastra para mirar</small></div>
+<nav id="modes"  style="display: none;" aria-label="Modo de navegación"><button id="overview" class="active">Vista general</button><button id="walk">Caminar</button><button id="reception"  style="display: none;">Recepción</button></nav>
+<div id="status" style="display: none;" aria-live="polite">Cargando…</div><div id="error" hidden><h2>No se pudo abrir el motor 3D</h2><p>Comprueba WebGL y conexión a internet. También puedes abrir un configurador directamente.</p><div id="fallback"></div></div></div>
+<script type="module" src="app.js"></script>
+</body></html>

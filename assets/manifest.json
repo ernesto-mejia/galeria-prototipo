@@ -1,0 +1,126 @@
+[
+  {
+    "id": "ev3",
+    "trim": "017GTL",
+    "color": "#1d3270",
+    "length": 4.3,
+    "original": 21705920,
+    "bytes": 16899552,
+    "nodes": 143,
+    "meshes": 109,
+    "materials": 72,
+    "textures": 5,
+    "paint": [
+      "MAT_E_UD"
+    ],
+    "triangles": 3667711,
+    "optimized": 2428472,
+    "optimizedTriangles": 547555,
+    "optimizedMaterials": 64,
+    "savedPercent": 88.8
+  },
+  {
+    "id": "ev4",
+    "trim": "328",
+    "color": "#022a69",
+    "length": 4.7,
+    "original": 16676552,
+    "bytes": 9173900,
+    "nodes": 120,
+    "meshes": 93,
+    "materials": 62,
+    "textures": 5,
+    "paint": [
+      "MAT_Ext_ACX_YachtBlue.001",
+      "MAT_Ext_ACX_YachtBlue.002"
+    ],
+    "triangles": 2019489,
+    "optimized": 2716604,
+    "optimizedTriangles": 235149,
+    "optimizedMaterials": 52,
+    "savedPercent": 83.7
+  },
+  {
+    "id": "ev5_en",
+    "trim": "GTL002",
+    "color": "#435b55",
+    "length": 4.6,
+    "original": 55040304,
+    "bytes": 38075168,
+    "nodes": 152,
+    "meshes": 110,
+    "materials": 110,
+    "textures": 41,
+    "paint": [
+      "MAT_OVK_IEGGravityGrey"
+    ],
+    "triangles": 2419745,
+    "optimized": 6517060,
+    "optimizedTriangles": 435817,
+    "optimizedMaterials": 89,
+    "savedPercent": 88.2
+  },
+  {
+    "id": "ev9",
+    "trim": "H860",
+    "color": "#204971",
+    "length": 5.05,
+    "original": 52977680,
+    "bytes": 24596108,
+    "nodes": 121,
+    "meshes": 97,
+    "materials": 98,
+    "textures": 2,
+    "paint": [
+      "MAT_SWP_COMMON"
+    ],
+    "triangles": 6264259,
+    "optimized": 3834724,
+    "optimizedTriangles": 851757,
+    "optimizedMaterials": 84,
+    "savedPercent": 92.8
+  },
+  {
+    "id": "pv5",
+    "trim": "ZT654",
+    "color": "#c4c4c4",
+    "length": 4.7,
+    "original": 47108716,
+    "bytes": 38074256,
+    "nodes": 69,
+    "meshes": 53,
+    "materials": 49,
+    "textures": 2,
+    "paint": [
+      "MAT_ABP_bodycolor",
+      "MAT_ABP_bodycolor.002"
+    ],
+    "triangles": 4352048,
+    "optimized": 4145856,
+    "optimizedTriangles": 1036461,
+    "optimizedMaterials": 44,
+    "savedPercent": 91.2
+  },
+  {
+    "id": "seltos",
+    "trim": "XLine",
+    "color": "#715a3f",
+    "length": 4.4,
+    "original": 51050732,
+    "bytes": 41376752,
+    "nodes": 158,
+    "meshes": 121,
+    "materials": 68,
+    "textures": 3,
+    "paint": [
+      "MAT_APG_PaleGreye",
+      "MAT_APG_PaleGreye.003",
+      "MAT_APG_PaleGreye.001"
+    ],
+    "triangles": 3617123,
+    "optimized": 4736508,
+    "optimizedTriangles": 1045044,
+    "optimizedMaterials": 62,
+    "savedPercent": 90.7
+  }
+]
