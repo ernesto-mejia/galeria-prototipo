@@ -67,7 +67,7 @@ for(const c of cars){
  const tag=document.createElement('button');tag.className='tag';tag.textContent=c.name;tag.onclick=()=>select(c);$('labels').append(tag);c.tag=tag;
  const a=document.createElement('a');a.href='../'+c.id+'/index.html';a.textContent=c.name;$('fallback').append(a);
 }
-const draco=new DRACOLoader().setDecoderPath('../ev3/jsm/libs/draco/gltf/');draco.setWorkerLimit(2);const loader=new GLTFLoader().setDRACOLoader(draco);
+const draco=new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/libs/draco/gltf/');draco.setWorkerLimit(2);const loader=new GLTFLoader().setDRACOLoader(draco);
 async function load(c){
  try{
  const gltf=await loader.loadAsync('assets/'+c.id+'.glb');const model=gltf.scene;model.updateMatrixWorld(true);let bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(V(0,0,0)),center=bounds.getCenter(V(0,0,0));const s=c.len/Math.max(size.x,size.z);

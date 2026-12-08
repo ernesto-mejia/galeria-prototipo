@@ -1,7 +1,7 @@
 # KC2026 · Gallery Live (V3)
 ## Instalación en XAMPP
 Extrae la carpeta showroom-live en C:\xampp\htdocs\kc2026. Abre http://localhost/kc2026/showroom-live/
-Se mantienen intactos los 6 configuradores y sus GLB originales. Three.js 0.172.0 se carga mediante el CDN que ya usa el proyecto; el decodificador Draco se encuentra en ../ev3/jsm/libs/draco/gltf/.
+Three.js 0.172.0 y su decodificador Draco se cargan desde jsDelivr; ambos requieren conexión a internet. Los modelos de la galería se cargan desde la carpeta `assets/`.
 ## Controles
 - Intro: recorrido de cámara calculado en WebGL.
 - Selecciona cualquier automóvil desde la lista o tocando su geometría/hotspot; acercamiento directo vía pasillo central.
